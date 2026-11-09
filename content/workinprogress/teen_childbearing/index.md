@@ -24,7 +24,11 @@ tags:
 
 projects: []
 
-url_pdf: uploads/Teen_Childbearing_Draft_2026-10.pdf
+url_pdf: uploads/Teen_Childbearing_Draft_2026-11.pdf
+
+links:
+- name: Online Appendix
+  url: uploads/Teen_Childbearing_Online_Appendix.pdf
 
 slides:
 ---
