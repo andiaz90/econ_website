@@ -119,3 +119,15 @@ status = 301
 from = "/uploads/resume.pdf"
 to = "/uploads/resume_Agustin_Diaz.pdf"
 status = 301
+
+[[redirects]]
+from = "/uploads/cog_preg_Online_Appendix.pdf"
+to = "/uploads/cog_preg_Supplemental_Appendix.pdf"
+status = 301
+force = true
+
+[[redirects]]
+from = "/uploads/cog_preg_Supplementary_Material.pdf"
+to = "/uploads/cog_preg_Supplemental_Appendix.pdf"
+status = 301
+force = true
